@@ -854,18 +854,12 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 onClick={() => onView(recipe)}
                 className={`bg-white rounded-2xl shadow-2xs hover:shadow-md transition-all duration-300 border overflow-hidden flex flex-col group cursor-pointer relative ${info.border}`}
               >
-                {/* Cabecera Biselada con Relieve y Sombra */}
-                <div className={`px-3 py-2 border-b transition-all flex items-center justify-between gap-2 ${info.gradient}`}>
-                  <div className="flex items-center gap-1.5 min-w-0 flex-1">
+                {/* Cabecera Biselada (solo tipo y badges de estado para no comprimir el título) */}
+                <div className={`px-3 py-1.5 border-b border-black/10 transition-all flex items-center justify-between gap-2 ${info.gradient}`}>
+                  <div className="flex items-center gap-1.5 shrink-0">
                     <span className={`shrink-0 px-1.5 py-0.5 rounded ${info.badgeBg} font-black text-[7.5px] uppercase tracking-wider shadow-2xs`}>
                       {info.label}
                     </span>
-                    <h3 
-                      className="font-serif text-xs font-black uppercase tracking-tight truncate text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.65)]" 
-                      title={recipe.name}
-                    >
-                      {recipe.name}
-                    </h3>
                   </div>
 
                   {/* Badges de Privacidad y Sync */}
@@ -907,6 +901,16 @@ export const Dashboard: React.FC<DashboardProps> = ({
                       </button>
                     )}
                   </div>
+                </div>
+
+                {/* Franja dedicada al Título completo de la ficha (hasta 2 líneas legibles) */}
+                <div className="px-3 py-2 bg-white border-b border-slate-100 min-h-[44px] flex items-center">
+                  <h3
+                    className="font-serif text-[12px] leading-snug font-black uppercase tracking-tight text-slate-900 line-clamp-2 w-full group-hover:text-emerald-800 transition-colors"
+                    title={recipe.name}
+                  >
+                    {recipe.name}
+                  </h3>
                 </div>
 
                 {/* Cuerpo de la Tarjeta Compacta: Foto 4x4 cm a la izquierda + Datos a la derecha */}
@@ -1045,18 +1049,12 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 onClick={() => onView(recipe)}
                 className={`bg-white rounded-2xl shadow-2xs hover:shadow-md transition-all duration-300 border overflow-hidden flex flex-col group cursor-pointer relative ${info.border}`}
               >
-                {/* Cabecera Biselada con Relieve y Sombra */}
-                <div className={`px-4 py-2.5 border-b transition-all flex items-center justify-between gap-2 ${info.gradient}`}>
-                  <div className="flex items-center gap-2 min-w-0 flex-1">
+                {/* Cabecera Biselada (solo tipo y badges de estado para no comprimir el título) */}
+                <div className={`px-4 py-2 border-b border-black/10 transition-all flex items-center justify-between gap-2 ${info.gradient}`}>
+                  <div className="flex items-center gap-2 shrink-0">
                     <span className={`shrink-0 px-2 py-0.5 rounded ${info.badgeBg} font-black text-[8px] uppercase tracking-wider shadow-2xs`}>
                       {info.label}
                     </span>
-                    <h3 
-                      className="font-serif text-sm font-black uppercase tracking-tight truncate text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.65)]" 
-                      title={recipe.name}
-                    >
-                      {recipe.name}
-                    </h3>
                   </div>
 
                   <div className="flex items-center gap-1.5 shrink-0">
@@ -1097,6 +1095,16 @@ export const Dashboard: React.FC<DashboardProps> = ({
                       </button>
                     )}
                   </div>
+                </div>
+
+                {/* Franja dedicada al Título completo de la ficha (hasta 2 líneas legibles) */}
+                <div className="px-4 py-2.5 bg-white border-b border-slate-100 min-h-[48px] flex items-center">
+                  <h3
+                    className="font-serif text-sm leading-snug font-black uppercase tracking-tight text-slate-900 line-clamp-2 w-full group-hover:text-emerald-800 transition-colors"
+                    title={recipe.name}
+                  >
+                    {recipe.name}
+                  </h3>
                 </div>
 
                 {/* Imagen Grande - object-right para enfocar exclusivamente la foto terminada de la derecha */}

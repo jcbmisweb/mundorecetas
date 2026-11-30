@@ -694,81 +694,66 @@ RECETA O IDEA A ADAPTAR PARA TAKE AWAY:
   };
 
   const getPastryInfographicPrompt = (): string => {
-    return `# ESTILO VISUAL OBLIGATORIO: INFOGRAFÍAS DE LA ESCUELA DE REPOSTERÍA PROFESIONAL
+    return `# ESTILO VISUAL OBLIGATORIO: INFOGRAFÍAS DE LA ESCUELA DE HOSTELERÍA Y TURISMO DE MURCIA · IES LA FLOTA
 
-Utiliza la imagen de referencia adjunta como **modelo visual obligatorio** para crear todas las infografías de recetas y procesos de pastelería.
+Junto a este texto recibes: (1) una receta o elaboración (en texto, ficha técnica o imagen), (2) una imagen de referencia de estilo y (3) dos logotipos del centro. Crea una infografía completa de la receta recibida, usando la imagen de referencia como modelo visual obligatorio. Todas las infografías deben parecer parte de una misma colección educativa, con identidad gráfica uniforme: la receta cambia, el diseño y los logos se mantienen.
 
-Todas las infografías deben parecer parte de una misma colección educativa, con una identidad gráfica uniforme. La receta cambiará, pero el diseño general debe mantenerse.
+## 1. DISEÑO (imitar la referencia)
+- Formato: vertical A4, composición de página completa.
+- Fondo: blanco cálido, limpio y luminoso.
+- Marco: líneas finas negras alrededor de la composición.
+- Colores: negro para títulos y textos; dorado suave para números, líneas y detalles destacados.
+- Tipografía: títulos grandes, negros, en mayúsculas y negrita; subtítulos compactos; textos técnicos pequeños pero legibles.
+- Ilustraciones: dibujos detallados, semirrealistas, con aspecto de ilustración gastronómica profesional.
+- Distribución: secciones separadas por líneas horizontales, composición ordenada y compacta.
 
-## 1. IMITA EL DISEÑO DE LA IMAGEN DE REFERENCIA
+## 2. LOGOS E IDENTIDAD DEL CENTRO (OBLIGATORIO)
+Los dos logos adjuntos son los oficiales del centro y deben aparecer en la cabecera, reproducidos tal cual:
+- Logo 1: "LA FLOTA INSTITUTO" (cuadrado azul con arcos concéntricos blancos). Colócalo en la esquina superior izquierda.
+- Logo 2: "JCB DESDE 1999" (letras azules sobre silueta gris de gorro de cocinero). Colócalo en la esquina superior derecha.
+- Entre ambos, centrado, el texto exacto y sin errores ortográficos: "ESCUELA DE HOSTELERÍA Y TURISMO DE MURCIA · IES LA FLOTA".
+Reglas para los logos:
+- Cópialos fielmente: no los redibujes, no cambies sus formas, letras, proporciones ni su orden.
+- Mantén sus colores originales (azul y gris); no los recolorees a negro ni a dorado.
+- Mismo tamaño aproximado para los dos, discretos pero perfectamente legibles, sin deformarlos.
+- No añadas otros logotipos, escudos ni emblemas inventados. Sin marcas de agua.
+- Si es necesario, repite los logos de forma pequeña y discreta en el pie de página, siempre idénticos.
 
-Reproduce su estilo visual siguiendo estas características:
+## 3. CONTENIDO: EXTRAER DE LA RECETA RECIBIDA
+Lee la receta completa y organiza su información en esta estructura. Usa únicamente los datos que aparezcan en ella; no inventes ingredientes, cantidades, temperaturas, tiempos ni pasos.
 
-- **Formato:** vertical A4, composición de página completa.
-- **Fondo:** blanco o blanco cálido, limpio y luminoso.
-- **Marco:** líneas finas negras alrededor de la composición.
-- **Colores principales:** negro para títulos y textos, dorado suave para números, detalles, líneas y elementos destacados.
-- **Tipografía:** títulos grandes, negros, en mayúsculas y con negrita; subtítulos compactos y textos técnicos pequeños pero legibles.
-- **Ilustraciones:** dibujos detallados, semirrealistas, con aspecto de ilustración gastronómica profesional.
-- **Distribución:** secciones claramente separadas mediante líneas horizontales, con una composición ordenada y compacta.
-- **Identidad corporativa:** incorpora el nombre «ESCUELA DE REPOSTERÍA PROFESIONAL» y un pequeño emblema de repostería en las esquinas, siguiendo la referencia. Mantén el diseño discreto y coherente.
-- **Estética:** infografía técnica de escuela profesional de pastelería, didáctica, elegante, precisa y visualmente atractiva.
+CABECERA
+Bajo la franja de logos, título "PASO A PASO: [nombre de la receta recibida]", en letras grandes, con una ilustración atractiva del resultado final.
 
-## 2. ESTRUCTURA FIJA DE TODAS LAS INFOGRAFÍAS
+SECCIÓN 1. INGREDIENTES Y MATERIAL
+Ingredientes con sus cantidades y número de raciones, en una columna. Al lado, los utensilios y equipos que la receta necesita, con pequeños dibujos identificables.
 
-Adapta el contenido de cada receta a esta estructura:
+SECCIÓN 2. PROCESO VISUAL DE ELABORACIÓN
+Parte principal. Divide el procedimiento en etapas numeradas en círculos dorados, de izquierda a derecha y de arriba abajo, unidas por flechas. Cada etapa lleva título corto, explicación técnica breve, temperaturas, tiempos o medidas relevantes e ilustración clara de la acción concreta (batir, amasar, laminar, cortar, saltear, hornear, montar, emplatar, etc.).
 
-**CABECERA**
-Título «PASO A PASO: [NOMBRE DE LA ELABORACIÓN]», con el nombre del producto destacado en letras grandes y una ilustración atractiva del resultado final.
+SECCIÓN 3. PARÁMETROS TÉCNICOS CLAVE
+Franja horizontal destacada con los datos fundamentales de la receta: temperaturas, tiempos de elaboración y cocción, reposos, puntos de cocción, espesores y cualquier medida crítica que aparezca en ella.
 
-**SECCIÓN 1. INGREDIENTES Y MATERIAL**
-Coloca los ingredientes y sus cantidades en una columna. Sitúa al lado los utensilios y equipos esenciales, representados con pequeños dibujos identificables.
+SECCIÓN 4. PUNTOS CRÍTICOS Y ERRORES FRECUENTES
+Pequeños dibujos comparativos "correcto / incorrecto" con una breve explicación del problema y su consecuencia. Parte de las advertencias que figuren en la receta; si completas alguno con un error técnico habitual de esa elaboración, que sea coherente con la receta.
 
-**SECCIÓN 2. PROCESO VISUAL DE ELABORACIÓN**
-Es la parte principal de la infografía. Divide el procedimiento en etapas numeradas con círculos dorados. Cada etapa debe incluir:
-- Un título corto.
-- Una explicación técnica breve.
-- Temperaturas, tiempos o medidas relevantes.
-- Una ilustración clara de la acción que se está realizando.
-- Flechas que indiquen el orden correcto del proceso.
+SECCIÓN 5. RESULTADO FINAL
+Ilustración grande y detallada del producto terminado, con flechas que señalen color, volumen, textura, estructura interna y acabado. Incluye los alérgenos presentes en la receta.
 
-Distribuye las etapas de izquierda a derecha y de arriba abajo, como en la referencia. Utiliza imágenes del proceso real, no iconos genéricos cuando sea posible.
+Adapta la estructura a cada elaboración: si una sección no tiene sentido para esa receta, omítela y reparte el espacio entre las demás.
 
-**SECCIÓN 3. PARÁMETROS TÉCNICOS CLAVE**
-Incluye una franja horizontal destacada con las temperaturas, tiempos, reposos, espesores, temperaturas de fermentación, cocción u otros datos fundamentales de la receta.
+## 4. REGLAS DE COHERENCIA VISUAL
+1. Misma paleta, tipografía, estilo de dibujo, numeración, marco, distribución y colocación de logos en todas las infografías.
+2. Ilustraciones específicas para cada técnica de la receta, mejor que iconos genéricos.
+3. Prioriza imágenes del procedimiento y explicaciones breves frente a párrafos largos.
+4. Densidad visual similar a la referencia, sin sacrificar legibilidad.
+5. Respeta las proporciones, cantidades, temperaturas y pasos de la receta original.
+6. Español correcto y terminología profesional de cocina y pastelería.
+7. Evita estilo fotográfico, minimalismo moderno, fondos de colores intensos, estética infantil o tarjetas flotantes.
+8. Si la receta tiene muchas etapas, reorganiza el espacio manteniendo la identidad visual y el formato vertical A4.
 
-**SECCIÓN 4. PUNTOS CRÍTICOS Y ERRORES FRECUENTES**
-Presenta pequeños dibujos comparativos de «correcto frente a incorrecto», con una breve explicación del problema y su consecuencia.
-
-**SECCIÓN 5. RESULTADO FINAL**
-Muestra una ilustración grande y detallada del producto terminado. Añade anotaciones con flechas para identificar color, volumen, textura, estructura interna, acabado u otras características de calidad pertinentes.
-
-Esta estructura es una guía visual: adapta las secciones a la elaboración concreta sin inventar información ni incluir apartados que no tengan sentido para la receta.
-
-## 3. REGLAS PARA MANTENER LA COHERENCIA VISUAL
-
-1. Mantén la misma paleta de colores, tipografía, estilo de dibujo, numeración, marco y distribución general en todas las infografías.
-2. Conserva la misma identidad gráfica aunque cambie por completo el tipo de elaboración.
-3. Utiliza ilustraciones específicas para cada técnica: amasado, laminado, formado, escudillado, cocción, montaje, decoración, etc.
-4. Prioriza las imágenes del procedimiento y las explicaciones breves frente a los párrafos largos.
-5. Mantén una densidad visual similar a la referencia, pero sin sacrificar la legibilidad.
-6. Respeta las proporciones, cantidades, temperaturas y pasos de la receta original. No inventes datos técnicos.
-7. Usa español correcto y terminología profesional de pastelería.
-8. Evita estilos fotográficos, diseños minimalistas modernos, fondos de colores intensos, estética infantil, tarjetas flotantes o composiciones que se alejen de la referencia.
-9. No cambies la identidad visual para adaptarla a modas gráficas ni diseñes una plantilla nueva.
-10. Si la receta contiene muchas etapas, reorganiza el espacio manteniendo la identidad visual y el formato vertical A4.
-
-## 4. INSTRUCCIÓN FINAL
-
-Genera directamente una **imagen de infografía completa**, siguiendo la imagen de referencia como plantilla visual de la colección.
-
-La salida debe incluir ilustraciones gastronómicas, ingredientes, utensilios, pasos numerados, flechas, parámetros técnicos, errores frecuentes y representación del producto terminado, según corresponda.
-
-**No escribas una receta convencional. No describas la infografía. No entregues solamente texto. Genera la imagen final.**
-
-Antes de terminar, comprueba que la infografía mantiene el mismo estilo gráfico que la referencia y que el proceso se entiende visualmente.
-
-${selectedRecipe ? `\n--- DATOS DE LA RECETA SELECCIONADA ---\nNombre: ${selectedRecipe.name}\nCategoría: ${selectedRecipe.category}\n` : ''}`;
+## 5. INSTRUCCIÓN FINAL
+Genera directamente la imagen de la infografía completa de la receta recibida, no una descripción ni solo texto. Antes de terminar, comprueba que los dos logos aparecen fieles a los originales, que el estilo coincide con la referencia, que los datos son fieles a la receta y que el proceso se entiende visualmente.${selectedRecipe ? `\n\n--- DATOS DE LA RECETA SELECCIONADA ---\nNombre: ${selectedRecipe.name}\nCategoría: ${selectedRecipe.category}\nRaciones: ${selectedRecipe.yieldQuantity} ${selectedRecipe.yieldUnit || 'PAX'}\n` : ''}`;
   };
 
   // Obtener el prompt activo según la pestaña
@@ -988,22 +973,22 @@ ${selectedRecipe ? `\n--- DATOS DE LA RECETA SELECCIONADA ---\nNombre: ${selecte
               <span className={`text-[9px] font-black uppercase px-2 py-0.5 rounded-full ${
                 activeTab === 'pastry_infographic' ? 'bg-rose-700 text-white' : 'bg-slate-100 text-slate-600'
               }`}>
-                Obrador / Pastelería
+                IES La Flota · A4
               </span>
             </div>
             <div>
               <h3 className="font-bold text-xs text-slate-900">
-                5. Infografía: Pastelería Didáctica
+                5. Infografía: IES La Flota (A4)
               </h3>
               <p className="text-[10px] text-slate-500 mt-0.5 leading-snug">
-                Prompt maestro para láminas de obrador, masas, tartas, cremas y puntos críticos.
+                Prompt maestro oficial con logos del centro para láminas de cocina y pastelería.
               </p>
             </div>
           </button>
         </div>
 
-        {/* Barra de Personalización (si aplica a imagen) */}
-        {(activeTab === 'image_standard' || activeTab === 'image_takeaway') && (
+        {/* Barra de Personalización (si aplica a imagen o infografía) */}
+        {(activeTab === 'image_standard' || activeTab === 'image_takeaway' || activeTab === 'pastry_infographic') && (
           <div className="bg-white border border-slate-200 rounded-2xl p-4 mb-6 shadow-2xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
             <div className="flex items-center gap-2">
               <div className="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center shrink-0">
@@ -1079,6 +1064,7 @@ ${selectedRecipe ? `\n--- DATOS DE LA RECETA SELECCIONADA ---\nNombre: ${selecte
                 {activeTab === 'image_standard' ? 'PROMPT MAESTRO · LÁMINA DOBLE 16:9 PLATOS NORMALES' :
                  activeTab === 'image_takeaway' ? 'PROMPT MAESTRO · LÁMINA DOBLE 16:9 TAKE AWAY' :
                  activeTab === 'digitalize_standard' ? 'PROMPT DIGITALIZADOR · FICHA TÉCNICA JSON' :
+                 activeTab === 'pastry_infographic' ? 'PROMPT MAESTRO · INFOGRAFÍA IES LA FLOTA (A4)' :
                  'PROMPT DIGITALIZADOR · TAKE AWAY & 5ª GAMA JSON'}
               </span>
             </div>
