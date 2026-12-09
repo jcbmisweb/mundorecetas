@@ -1,4 +1,4 @@
-export const PASTRY_INFOGRAPHIC_PROMPT = `# ESTILO VISUAL OBLIGATORIO: INFOGRAFÍAS DE LA ESCUELA DE HOSTELERÍA Y TURISMO DE MURCIA, "LA FLOTA"
+export const PASTRY_INFOGRAPHIC_PROMPT = `# ESTILO VISUAL OBLIGATORIO: INFOGRAFÍAS DE LA ESCUELA DE HOSTELERÍA Y TURISMO DE MURCIA, "IES LA FLOTA"
 
 Junto a este texto recibes: (1) una receta o elaboración (en texto, ficha técnica o imagen), (2) una imagen de referencia de estilo y (3) dos logotipos del centro. Crea una infografía completa de la receta recibida, usando la imagen de referencia como modelo visual obligatorio. Todas las infografías deben parecer parte de una misma colección educativa, con identidad gráfica uniforme: la receta cambia, el diseño y los logos se mantienen.
 
